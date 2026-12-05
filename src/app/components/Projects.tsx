@@ -75,7 +75,7 @@ export function Projects() {
     visible: { opacity: 1, y: 0, transition: { duration: 1.2, ease: [0.22, 1, 0.36, 1] } },
   };
 
-  // Featured work. Neural Synthesizer is live; the other links are private for now.
+  // Featured work. Neural Synthesizer and Quantum Commerce are live; the other links are private for now.
   type Featured = { id: string; title: string; category: string; image: string; description: string; links?: { label: string; href: string }[] };
   const projects: Featured[] = [
     {
@@ -107,8 +107,12 @@ export function Projects() {
       id: '04',
       title: 'Quantum Commerce',
       category: 'Full-Stack / E-commerce',
-      image: 'https://images.unsplash.com/photo-1771011726574-60ab6028724a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMG1vZGVybiUyMHRlY2hub2xvZ3klMjB0ZXh0dXJlfGVufDF8fHx8MTc3NzMzMTg1Mnww&ixlib=rb-4.1.0&q=80&w=1080',
-      description: 'A headless e-commerce experience prioritizing speed, aesthetics, and zero friction in the checkout flow.',
+      image: '/quantum-commerce.webp',
+      description: "A working headless store: one-page checkout with simulated payments, stock that can't oversell, an admin and a public API. Every product photo is path-traced from code.",
+      links: [
+        { label: 'Live app', href: 'https://quantum-commerce.vercel.app' },
+        { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/quantum-commerce' },
+      ],
     },
   ];
 
