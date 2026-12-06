@@ -98,13 +98,13 @@ export function Projects() {
     },
     {
       id: '03',
-      title: 'Vanguard OS',
+      title: 'Vanguard UI',
       category: 'Design System / Architecture',
       image: '/vanguard-os.webp',
       description: 'A matte-black, frosted-glass design system: 52 accessible React components, charts and page blocks, each added with one command, and three working templates built only from the kit.',
       links: [
         { label: 'Live site', href: 'https://vanguard-os-ui.vercel.app' },
-        { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/vanguard-os' },
+        { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/vanguard-ui' },
       ],
     },
     {
