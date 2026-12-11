@@ -75,7 +75,7 @@ export function Projects() {
     visible: { opacity: 1, y: 0, transition: { duration: 1.2, ease: [0.22, 1, 0.36, 1] } },
   };
 
-  // Featured work. Neural Synthesizer and Quantum Commerce are live; the other links are private for now.
+  // Featured work. Neural Synthesizer, Airly OS and Quantum Commerce are live; Aura Analytics is private for now.
   type Featured = { id: string; title: string; category: string; image: string; description: string; links?: { label: string; href: string }[] };
   const projects: Featured[] = [
     {
@@ -98,13 +98,14 @@ export function Projects() {
     },
     {
       id: '03',
-      title: 'Vanguard UI',
-      category: 'Design System / Architecture',
-      image: '/vanguard-os.webp',
-      description: 'A matte-black, frosted-glass design system: 52 accessible React components, charts and page blocks, each added with one command, and three working templates built only from the kit.',
+      title: 'Airly OS',
+      category: 'Operating System / Linux',
+      image: '/airly-os.webp',
+      description: 'My own Linux distribution: a glass desktop with a menu bar, dock and Control Centre, built on Fedora and KDE Plasma and shipped as one signed image with updates you can undo. Version 0.1 is out; security and voice-assistant editions are on the way.',
       links: [
-        { label: 'Live site', href: 'https://vanguard-os-ui.vercel.app' },
-        { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/vanguard-ui' },
+        { label: 'Website', href: 'https://airly-os-website.vercel.app' },
+        { label: 'Download', href: 'https://github.com/Smaran-Prakash-Jani/airly-os/releases/latest' },
+        { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/airly-os' },
       ],
     },
     {
@@ -166,6 +167,17 @@ export function Projects() {
       links: [
         { label: 'Download', href: 'https://github.com/Smaran-Prakash-Jani/orbit-relay/releases/latest' },
         { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/orbit-relay' },
+      ],
+    },
+    {
+      id: '10',
+      title: 'Vanguard UI',
+      category: 'Design System / Architecture',
+      description: 'A matte-black, frosted-glass design system: 52 accessible React components, charts and page blocks, each added with one command, and three working templates built only from the kit.',
+      stack: ['Next.js 16', 'React 19', 'Tailwind v4', 'TypeScript'],
+      links: [
+        { label: 'Live site', href: 'https://vanguard-os-ui.vercel.app' },
+        { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/vanguard-ui' },
       ],
     },
   ];
