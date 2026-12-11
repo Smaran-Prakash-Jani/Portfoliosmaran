@@ -104,7 +104,7 @@ export function Projects() {
       description: 'My own Linux distribution: a glass desktop with a menu bar, dock and Control Centre, built on Fedora and KDE Plasma and shipped as one signed image with updates you can undo. Version 0.1 is out; security and voice-assistant editions are on the way.',
       links: [
         { label: 'Website', href: 'https://airly-os-website.vercel.app' },
-        { label: 'Download', href: 'https://github.com/Smaran-Prakash-Jani/airly-os/releases/latest' },
+        { label: 'Download', href: 'https://archive.org/download/airly-os-0.1/airly-os-0.1-20261210.iso' },
         { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/airly-os' },
       ],
     },
