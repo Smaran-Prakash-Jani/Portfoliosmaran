@@ -180,6 +180,14 @@ export function Projects() {
         { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/vanguard-ui' },
       ],
     },
+    {
+      id: '11',
+      title: 'Rebgent',
+      category: 'AI / Developer Tools',
+      description: 'My own desktop app that runs Claude Code, Codex, Gemini and local Ollama models on one project at the same time. Each agent works in its own git worktree; Rebgent merges the branches and runs the tests. Councils give every model an equal, paced say on a hard question, and a shared Markdown memory means no session starts from zero.',
+      stack: ['Electron', 'Node.js', 'Git worktrees', 'Ollama'],
+      links: [{ label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/rebgent' }],
+    },
   ];
 
   return (
