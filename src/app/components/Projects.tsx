@@ -192,7 +192,7 @@ export function Projects() {
       id: '12',
       title: 'Hasta',
       category: 'Computer Vision / Web',
-      description: 'A hand-motion studio that runs in the browser: the webcam reads 21 points on each hand. Draw in the air, play a theremin in raag scales, pop bubbles, play rock paper scissors against an AI that learns your habits, teach it your own signs, sculpt 3D shapes with a pinch and shoot a bow at a target. The video never leaves your device.',
+      description: 'A hand-motion studio that runs in the browser: the webcam reads 21 points on each hand. Draw in the air, play theremin, piano or guitar with your fingers over a beat (raag scales too), pop bubbles, play rock paper scissors against an AI that learns your habits, teach it your own signs, sculpt and stretch 3D shapes with a pinch and shoot a bow at a target. The video never leaves your device.',
       stack: ['TypeScript', 'MediaPipe', 'three.js', 'Web Audio'],
       links: [
         { label: 'Live site', href: 'https://hasta-beta.vercel.app' },
