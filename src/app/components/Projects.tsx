@@ -188,6 +188,17 @@ export function Projects() {
       stack: ['Electron', 'Node.js', 'Git worktrees', 'Ollama'],
       links: [{ label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/rebgent' }],
     },
+    {
+      id: '12',
+      title: 'Hasta',
+      category: 'Computer Vision / Web',
+      description: 'A hand-motion studio that runs in the browser: the webcam reads 21 points on each hand. Draw in the air, play a theremin in raag scales, pop bubbles, play rock paper scissors against an AI that learns your habits, teach it your own signs and sculpt 3D shapes with a pinch. The video never leaves your device.',
+      stack: ['TypeScript', 'MediaPipe', 'three.js', 'Web Audio'],
+      links: [
+        { label: 'Live site', href: 'https://hasta-beta.vercel.app' },
+        { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/hasta' },
+      ],
+    },
   ];
 
   return (
