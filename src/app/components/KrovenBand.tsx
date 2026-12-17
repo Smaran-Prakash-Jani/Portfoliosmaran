@@ -1,11 +1,7 @@
-import React, { useEffect, useRef } from 'react';
+import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import '@fontsource-variable/big-shoulders-display';
-import { GLSlot } from './fx/GLSlot';
 import { BlurText, ScrambleText } from './fx/TextFx';
-// The same steel as the top of the Kroven website: the cursor heats it like a torch,
-// and it cools into temper colours. Plain JS module, shared with that site.
-import { startSteel } from './fx/kroven-steel.js';
+import { TiltMedia } from './fx/ScrollFx';
 
 const KROVEN_URL = 'https://kroven-eta.vercel.app';
 
@@ -20,46 +16,7 @@ const madeAtKroven = [
   { name: 'Vanguard UI', href: 'https://vanguard-os-ui.vercel.app' },
 ];
 
-/** The live plate. Its own wrapper receives the pointer, so the torch follows the cursor. */
-function SteelPlate() {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const family = '"Big Shoulders Display Variable"';
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let steel: { destroy: () => void } | null = null;
-    let cancelled = false;
-
-    Promise.race([
-      document.fonts.load(`900 100px ${family}`, 'KROVEN'),
-      new Promise((resolve) => setTimeout(resolve, 2500)),
-    ])
-      .catch(() => undefined)
-      .then(() => {
-        if (cancelled) return;
-        try {
-          steel = startSteel(canvas, { family, reducedMotion, intro: 'visible' });
-        } catch (err) {
-          console.warn('Kroven plate unavailable:', err);
-        }
-      });
-
-    return () => {
-      cancelled = true;
-      steel?.destroy();
-    };
-  }, []);
-
-  return (
-    <div className="absolute inset-0 touch-pan-y">
-      <canvas ref={canvasRef} aria-hidden="true" className="block w-full h-full" />
-    </div>
-  );
-}
-
-/** Kroven, the company: a stamped steel plate instead of a project card. */
+/** Kroven, the company: the top of its website, instead of a project card. */
 export function KrovenBand() {
   return (
     <section
@@ -79,30 +36,37 @@ export function KrovenBand() {
           <div className="absolute right-0 top-1/2 -translate-y-1/2 w-1 h-1 bg-[#E2C46F]/60 rounded-full" />
           <div className="absolute left-0 top-1/2 -translate-y-1/2 w-8 h-[1px] bg-white/45" />
         </div>
-        <span className="font-mono text-[8px] tracking-[0.2em] text-white/45 hidden md:block">HEAT.TO_TEMPER</span>
+        <span className="font-mono text-[8px] tracking-[0.2em] text-white/45 hidden md:block">SITE.LIVE</span>
       </div>
 
-      <div
-        data-gl-zone
-        data-cursor-label="Heat it"
-        className="relative aspect-[4/5] md:aspect-[21/8] overflow-hidden border border-white/[0.06] bg-[#121a2c]"
+      <a
+        href={KROVEN_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-cursor-label="Visit Kroven"
+        aria-label="Visit the Kroven website"
+        className="group relative block"
       >
-        <picture>
-          <source media="(max-width: 767px)" srcSet="/kroven-plate-tall.webp" />
-          <img src="/kroven-plate.webp" alt="" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover" />
-        </picture>
-        <GLSlot>
-          <SteelPlate />
-        </GLSlot>
-        <div className="pointer-events-none absolute top-0 left-0 w-4 h-4 border-t-[1px] border-l-[1px] border-white/30 z-10" />
-        <div className="pointer-events-none absolute top-0 right-0 w-4 h-4 border-t-[1px] border-r-[1px] border-white/30 z-10" />
-        <div className="pointer-events-none absolute bottom-0 left-0 w-4 h-4 border-b-[1px] border-l-[1px] border-white/30 z-10" />
-        <div className="pointer-events-none absolute bottom-0 right-0 w-4 h-4 border-b-[1px] border-r-[1px] border-white/30 z-10" />
-        <span className="pointer-events-none absolute right-4 bottom-3 z-10 font-mono text-[9px] uppercase tracking-[0.2em] text-white/50">
-          <span className="hidden [@media(hover:hover)]:inline">Move across the steel</span>
-          <span className="[@media(hover:hover)]:hidden">Drag across the steel</span>
-        </span>
-      </div>
+        <TiltMedia max={3} className="relative aspect-[16/9]">
+          <div className="relative w-full h-full overflow-hidden border border-white/[0.08] bg-[#090d18]">
+            <img
+              src="/kroven-hero.webp"
+              srcSet="/kroven-hero-sm.webp 960w, /kroven-hero.webp 1920w"
+              sizes="(max-width: 767px) 100vw, 80vw"
+              width={1920}
+              height={1080}
+              alt="The top of the Kroven website: KROVEN in liquid chrome over swirling molten metal, with the line We build business websites, the new words still glowing like hot metal."
+              loading="lazy"
+              decoding="async"
+              className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.015]"
+            />
+          </div>
+        </TiltMedia>
+        <div className="pointer-events-none absolute -top-2 -left-2 w-4 h-4 border-t-[1px] border-l-[1px] border-white/30 z-10" />
+        <div className="pointer-events-none absolute -top-2 -right-2 w-4 h-4 border-t-[1px] border-r-[1px] border-white/30 z-10" />
+        <div className="pointer-events-none absolute -bottom-2 -left-2 w-4 h-4 border-b-[1px] border-l-[1px] border-white/30 z-10" />
+        <div className="pointer-events-none absolute -bottom-2 -right-2 w-4 h-4 border-b-[1px] border-r-[1px] border-white/30 z-10" />
+      </a>
 
       <div className="grid grid-cols-1 md:grid-cols-[1fr_1.4fr] gap-6 md:gap-16 mt-10 md:mt-16">
         <h3 className="text-4xl md:text-6xl font-medium tracking-tighter text-white leading-[0.95]">
