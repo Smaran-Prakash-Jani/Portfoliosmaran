@@ -199,6 +199,22 @@ export function Projects() {
         { label: 'Source', href: 'https://github.com/Smaran-Prakash-Jani/hasta' },
       ],
     },
+    {
+      id: '13',
+      title: 'Kroven',
+      category: 'Company / WebGL Website',
+      description: 'The website for Kroven, my company. The name is stamped into a slab of brushed steel drawn in WebGL, and your cursor heats it like a torch: the steel glows, then cools into the real temper colours of heated steel (straw, bronze, purple, blue) that slowly fade. Below it: what Kroven builds, our products, lessons and a contact form.',
+      stack: ['WebGL2', 'GLSL', 'Vite', 'JavaScript'],
+      links: [{ label: 'Live site', href: 'https://kroven-eta.vercel.app' }],
+    },
+    {
+      id: '14',
+      title: 'Tidewatch',
+      category: 'Security / AI Tools',
+      description: 'A read-only security auditor for MCP setups, the files that connect AI assistants to tools. It flags risky launch commands, passwords left in environment variables and headers, and unencrypted remote servers, explains each fix, and exports a redacted report. It runs as a command-line tool, a Linux desktop app and a web workspace.',
+      stack: ['Python', 'PyQt5', 'React', 'Vercel Functions'],
+      links: [{ label: 'Live app', href: 'https://tidewatch-three.vercel.app' }],
+    },
   ];
 
   return (
