@@ -63,8 +63,8 @@ export function Navbar() {
     return () => observer.disconnect();
   }, [ready]);
 
-  // The Process interlude belongs to About (01.B)
-  const activeIdx = navLinks.findIndex((l) => l.sectionId === (activeSection === 'process' ? 'about' : activeSection));
+  // The Kroven band (01.A) and the Process interlude (01.B) belong to About
+  const activeIdx = navLinks.findIndex((l) => l.sectionId === (activeSection === 'process' || activeSection === 'kroven' ? 'about' : activeSection));
   const current = activeIdx >= 0 ? navLinks[activeIdx] : home;
 
   // A shutter "click": the blades close over the rail, the view changes behind them, they open again

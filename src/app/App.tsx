@@ -3,6 +3,7 @@ import { motion, MotionConfig, useMotionValue, useTransform } from 'motion/react
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
+import { KrovenBand } from './components/KrovenBand';
 import { Process } from './components/Process';
 import { Projects } from './components/Projects';
 import { Capabilities } from './components/Capabilities';
@@ -27,6 +28,7 @@ const Page = React.memo(function Page() {
         <Hero />
         <Portrait />
         <About />
+        <KrovenBand />
         <Process />
         <Projects />
         <MarqueeBand />

@@ -8,6 +8,7 @@ const IdCard = lazy(() => import('./ResumeIdCard'));
 type TimelineItem = { year: string; role: string; corp: string; desc?: string };
 
 const experience: TimelineItem[] = [
+  { year: "2026—PRES", role: "Founder", corp: "KROVEN", desc: "My own company: websites, online stores and AI agents for clients, our own products (Airly OS, Hasta, Rebgent, Tidewatch and more), and lessons for people learning to build." },
   { year: "2026—PRES", role: "Full-Stack Developer", corp: "CRM TECHNOLOGY · FREELANCE", desc: "Designed and built the company's own commerce platform to replace their Shopify store: storefront, dealer portal, quotes and PDF invoices, PC builder and a 2FA-secured admin. Live in production." },
   { year: "2025—26", role: "Cyber Security Intern", corp: "CODEALPHA", desc: "Built a Python password-strength checker and a socket-based port scanner, and wrote a security-awareness report on phishing and malware." },
   { year: "2025", role: "Campus Ambassador", corp: "GOOGLE · STUDENT AMBASSADOR PROGRAM", desc: "Worked with a community of students on campus initiatives around technology, AI and leadership." },
